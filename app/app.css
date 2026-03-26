@@ -1,0 +1,294 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-sn-pro: "SN Pro", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+html,
+body {
+  @apply min-h-screen bg-white dark:bg-gray-950;
+
+  @media (prefers-color-scheme: dark) {
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+
+  /* Game theme: default (gold/navy). To use another theme, set data-theme on <html>, e.g. data-theme="ocean" */
+  --game-bg-from: #03042a;
+  --game-bg-via: #05063d;
+  --game-bg-to: #03042a;
+  --game-accent: #b89600;
+  --game-accent-hover: #d4af37;
+  --game-accent-foreground: #03042a;
+  --game-board: #00006d;
+  --game-panel: #03042a;
+  --game-shimmer-from: #b89600;
+  --game-shimmer-mid: #fff5b0;
+  --game-shimmer-mid2: #ffe066;
+  --game-timer-ok: #b89600;
+  --game-timer-warn: #e67e22;
+  --game-timer-danger: #e74c3c;
+  --game-medal-gold: #ffd700;
+  --game-medal-silver: #c0c0c0;
+  --game-medal-bronze: #cd7f32;
+  --game-welcome-btn: #7209b7;
+  --game-welcome-btn-hover: #8610d4;
+  --game-welcome-btn-shadow: #4c0780;
+  --game-welcome-btn-disabled: #4c0780;
+  --game-player-bar: #0d0d14;
+  --game-accent-shadow: #7a6912;
+  --game-accent-shadow-disabled: #5c4a0e;
+  --game-shimmer-gradient: linear-gradient(
+    110deg,
+    var(--game-shimmer-from) 30%,
+    var(--game-shimmer-mid) 45%,
+    var(--game-shimmer-mid2) 50%,
+    var(--game-shimmer-mid) 55%,
+    var(--game-shimmer-from) 70%
+  );
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --game-text: #000000;
+  --game-bg-from: #f5f5f4;
+  --game-bg-via: #e7e5e4;
+  --game-bg-to: #f5f5f4;
+  --game-accent: #000000;
+  --game-accent-hover: #171717;
+  --game-accent-foreground: #ffffff;
+  --game-board: #57534e;
+  --game-panel: #e7e5e4;
+  --game-shimmer-from: #171717;
+  --game-shimmer-mid: #fef3c7;
+  --game-shimmer-mid2: #fde68a;
+  --game-timer-ok: #000000;
+  --game-timer-warn: #c2410c;
+  --game-timer-danger: #b91c1c;
+  --game-medal-gold: #b45309;
+  --game-medal-silver: #64748b;
+  --game-medal-bronze: #92400e;
+  --game-welcome-btn: #000000;
+  --game-welcome-btn-hover: #171717;
+  --game-welcome-btn-shadow: #000000;
+  --game-welcome-btn-disabled: #78716c;
+  --game-player-bar: #d6d3d1;
+  --game-accent-shadow: #000000;
+  --game-accent-shadow-disabled: #57534e;
+  --game-shimmer-gradient: linear-gradient(
+    110deg,
+    var(--game-shimmer-from) 30%,
+    var(--game-shimmer-mid) 45%,
+    var(--game-shimmer-mid2) 50%,
+    var(--game-shimmer-mid) 55%,
+    var(--game-shimmer-from) 70%
+  );
+}
+
+[data-theme="light"] .game-bg,
+[data-theme="light"] .game-board-bg,
+[data-theme="light"] .game-panel-bg {
+  color: var(--game-text);
+}
+
+[data-theme="light"] .game-bg .text-white,
+[data-theme="light"] .game-board-bg .text-white,
+[data-theme="light"] .game-panel-bg .text-white {
+  color: var(--game-text) !important;
+}
+
+[data-theme="ocean"] {
+  --game-bg-from: #0a1628;
+  --game-bg-via: #0d2137;
+  --game-bg-to: #0a1628;
+  --game-accent: #0d9488;
+  --game-accent-hover: #14b8a6;
+  --game-accent-foreground: #f0fdfa;
+  --game-board: #0e7490;
+  --game-panel: #0c4a6e;
+  --game-shimmer-from: #0d9488;
+  --game-shimmer-mid: #5eead4;
+  --game-shimmer-mid2: #2dd4bf;
+  --game-timer-ok: #0d9488;
+  --game-timer-warn: #ea580c;
+  --game-timer-danger: #dc2626;
+  --game-medal-gold: #fbbf24;
+  --game-medal-silver: #94a3b8;
+  --game-medal-bronze: #b45309;
+  --game-welcome-btn: #0369a1;
+  --game-welcome-btn-hover: #0284c7;
+  --game-welcome-btn-shadow: #0c4a6e;
+  --game-welcome-btn-disabled: #0c4a6e;
+  --game-player-bar: #0f172a;
+  --game-accent-shadow: #0c4a6e;
+  --game-accent-shadow-disabled: #0a3d5c;
+  --game-shimmer-gradient: linear-gradient(
+    110deg,
+    var(--game-shimmer-from) 30%,
+    var(--game-shimmer-mid) 45%,
+    var(--game-shimmer-mid2) 50%,
+    var(--game-shimmer-mid) 55%,
+    var(--game-shimmer-from) 70%
+  );
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    @apply bg-background text-foreground;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% center;
+  }
+  100% {
+    background-position: -200% center;
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 2s ease-in-out infinite;
+}
+
+.game-bg {
+  background: linear-gradient(
+    to bottom,
+    var(--game-bg-from),
+    var(--game-bg-via),
+    var(--game-bg-to)
+  );
+}
+
+.game-board-bg {
+  background-color: var(--game-board);
+}
+
+.game-panel-bg {
+  background-color: var(--game-panel);
+}
+
+.game-board-bg-answered {
+  background-color: color-mix(in srgb, var(--game-board) 30%, transparent);
+}

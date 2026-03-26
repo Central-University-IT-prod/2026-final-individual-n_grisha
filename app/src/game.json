@@ -1,0 +1,978 @@
+{
+  "title": {
+    "en": "Quiz Night: General Knowledge",
+    "ru": "Викторина: Общие знания"
+  },
+  "rounds": [
+    {
+      "index": 0,
+      "categories": [
+        {
+          "title": {
+            "en": "History",
+            "ru": "История"
+          },
+          "questions": [
+            {
+              "id": "hist-1-1",
+              "price": 100,
+              "text": {
+                "en": "In what year did World War II end?",
+                "ru": "В каком году закончилась Вторая мировая война?"
+              },
+              "answer": {
+                "en": "1945",
+                "ru": "1945"
+              }
+
+            },
+            {
+              "id": "hist-1-2",
+              "price": 200,
+              "text": {
+                "en": "Who was the first president of the United States?",
+                "ru": "Кто был первым президентом США?"
+              },
+              "answer": {
+                "en": "George Washington",
+                "ru": "Джордж Вашингтон"
+              }
+
+            },
+            {
+              "id": "hist-1-3",
+              "price": 300,
+              "text": {
+                "en": "Which empire built the Great Wall of China?",
+                "ru": "Какая империя построила Великую китайскую стену?"
+              },
+              "answer": {
+                "en": "Chinese empires (Qin and Ming)",
+                "ru": "Китайские империи (Цинь и Мин)"
+              }
+
+            },
+            {
+              "id": "hist-1-4",
+              "price": 400,
+              "text": {
+                "en": "In which city did the Renaissance begin?",
+                "ru": "В каком городе началось Возрождение?"
+              },
+              "answer": {
+                "en": "Florence",
+                "ru": "Флоренция"
+              }
+
+            },
+            {
+              "id": "hist-1-5",
+              "price": 500,
+              "text": {
+                "en": "Who discovered America in 1492?",
+                "ru": "Кто открыл Америку в 1492 году?"
+              },
+              "answer": {
+                "en": "Christopher Columbus",
+                "ru": "Христофор Колумб"
+              }
+
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Science",
+            "ru": "Наука"
+          },
+          "questions": [
+            {
+              "id": "sci-1-1",
+              "price": 100,
+              "text": {
+                "en": "What is the chemical symbol for water?",
+                "ru": "Какой химический символ у воды?"
+              },
+              "answer": {
+                "en": "H2O",
+                "ru": "H2O"
+              }
+
+            },
+            {
+              "id": "sci-1-2",
+              "price": 200,
+              "text": {
+                "en": "What planet is known as the Red Planet?",
+                "ru": "Какая планета известна как Красная планета?"
+              },
+              "answer": {
+                "en": "Mars",
+                "ru": "Марс"
+              }
+
+            },
+            {
+              "id": "sci-1-3",
+              "price": 300,
+              "text": {
+                "en": "What is the speed of light in vacuum (approximately)?",
+                "ru": "Чему примерно равна скорость света в вакууме?"
+              },
+              "answer": {
+                "en": "300,000 km/s",
+                "ru": "300 000 км/с"
+              }
+
+            },
+            {
+              "id": "sci-1-4",
+              "price": 400,
+              "text": {
+                "en": "Who developed the theory of relativity?",
+                "ru": "Кто разработал теорию относительности?"
+              },
+              "answer": {
+                "en": "Albert Einstein",
+                "ru": "Альберт Эйнштейн"
+              }
+
+            },
+            {
+              "id": "sci-1-5",
+              "price": 500,
+              "text": {
+                "en": "What is the smallest prime number?",
+                "ru": "Какое наименьшее простое число?"
+              },
+              "answer": {
+                "en": "2",
+                "ru": "2"
+              }
+
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Geography",
+            "ru": "География"
+          },
+          "questions": [
+            {
+              "id": "geo-1-1",
+              "price": 100,
+              "text": {
+                "en": "What is the capital of France?",
+                "ru": "Какой город — столица Франции?"
+              },
+              "answer": {
+                "en": "Paris",
+                "ru": "Париж"
+              }
+
+            },
+            {
+              "id": "geo-1-2",
+              "price": 200,
+              "text": {
+                "en": "Which is the largest ocean on Earth?",
+                "ru": "Какой океан самый большой на Земле?"
+              },
+              "answer": {
+                "en": "Pacific Ocean",
+                "ru": "Тихий океан"
+              }
+
+            },
+            {
+              "id": "geo-1-3",
+              "price": 300,
+              "text": {
+                "en": "In which country is the Amazon rainforest located?",
+                "ru": "В какой стране расположен тропический лес Амазонки?"
+              },
+              "answer": {
+                "en": "Brazil (and others)",
+                "ru": "Бразилия (и другие)"
+              }
+
+            },
+            {
+              "id": "geo-1-4",
+              "price": 400,
+              "text": {
+                "en": "What is the longest river in the world?",
+                "ru": "Какая река самая длинная в мире?"
+              },
+              "answer": {
+                "en": "Nile (or Amazon)",
+                "ru": "Нил (или Амазонка)"
+              }
+
+            },
+            {
+              "id": "geo-1-5",
+              "price": 500,
+              "text": {
+                "en": "Which country has the most time zones?",
+                "ru": "В какой стране больше всего часовых поясов?"
+              },
+              "answer": {
+                "en": "France (12)",
+                "ru": "Франция (12)"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Culture",
+            "ru": "Культура"
+          },
+          "questions": [
+            {
+              "id": "cult-1-1",
+              "price": 100,
+              "text": {
+                "en": "Who wrote Romeo and Juliet?",
+                "ru": "Кто написал «Ромео и Джульетту»?"
+              },
+              "answer": {
+                "en": "William Shakespeare",
+                "ru": "Уильям Шекспир"
+              }
+
+            },
+            {
+              "id": "cult-1-2",
+              "price": 200,
+              "text": {
+                "en": "Which artist painted the Mona Lisa?",
+                "ru": "Какой художник написал «Мону Лизу»?"
+              },
+              "answer": {
+                "en": "Leonardo da Vinci",
+                "ru": "Леонардо да Винчи"
+              }
+
+            },
+            {
+              "id": "cult-1-3",
+              "price": 300,
+              "text": {
+                "en": "What is the national instrument of Scotland?",
+                "ru": "Какой национальный инструмент Шотландии?"
+              },
+              "answer": {
+                "en": "Bagpipes",
+                "ru": "Волынка"
+              }
+            },
+            {
+              "id": "cult-1-4",
+              "price": 400,
+              "text": {
+                "en": "In which country did the opera genre originate?",
+                "ru": "В какой стране зародился жанр оперы?"
+              },
+              "answer": {
+                "en": "Italy",
+                "ru": "Италия"
+              }
+
+            },
+            {
+              "id": "cult-1-5",
+              "price": 500,
+              "text": {
+                "en": "Who composed the Ninth Symphony?",
+                "ru": "Кто написал Девятую симфонию?"
+              },
+              "answer": {
+                "en": "Ludwig van Beethoven",
+                "ru": "Людвиг ван Бетховен"
+              }
+
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Sports",
+            "ru": "Спорт"
+          },
+          "questions": [
+            {
+              "id": "sport-1-1",
+              "price": 100,
+              "text": {
+                "en": "How many players are on a soccer team on the field?",
+                "ru": "Сколько игроков в футбольной команде на поле?"
+              },
+              "answer": {
+                "en": "11",
+                "ru": "11"
+              }
+
+            },
+            {
+              "id": "sport-1-2",
+              "price": 200,
+              "text": {
+                "en": "In which sport do you score a touchdown?",
+                "ru": "В каком виде спорта забивают тачдаун?"
+              },
+              "answer": {
+                "en": "American football",
+                "ru": "Американский футбол"
+              }
+
+            },
+            {
+              "id": "sport-1-3",
+              "price": 300,
+              "text": {
+                "en": "Which country has won the most FIFA World Cups?",
+                "ru": "Какая страна выигрывала чемпионат мира по футболу чаще всего?"
+              },
+              "answer": {
+                "en": "Brazil (5)",
+                "ru": "Бразилия (5)"
+              }
+
+            },
+            {
+              "id": "sport-1-4",
+              "price": 400,
+              "text": {
+                "en": "What color is the jersey of the Tour de France leader?",
+                "ru": "Какого цвета майка лидера Тур де Франс?"
+              },
+              "answer": {
+                "en": "Yellow",
+                "ru": "Жёлтая"
+              }
+
+            },
+            {
+              "id": "sport-1-5",
+              "price": 500,
+              "text": {
+                "en": "In which city were the 2012 Summer Olympics held?",
+                "ru": "В каком городе проходили летние Олимпийские игры 2012 года?"
+              },
+              "answer": {
+                "en": "London",
+                "ru": "Лондон"
+              }
+
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Programming",
+            "ru": "Код"
+          },
+          "questions": [
+            {
+              "id": "prog-1-1",
+              "price": 100,
+              "text": {
+                "en": "What keyword declares a constant in JavaScript?",
+                "ru": "Какое ключевое слово объявляет константу в JavaScript?"
+              },
+              "answer": {
+                "en": "const",
+                "ru": "const"
+              }
+
+            },
+            {
+              "id": "prog-1-2",
+              "price": 200,
+              "text": {
+                "en": "What does HTML stand for?",
+                "ru": "Что означает аббревиатура HTML?"
+              },
+              "answer": {
+                "en": "HyperText Markup Language",
+                "ru": "Язык гипертекстовой разметки"
+              }
+
+            },
+            {
+              "id": "prog-1-3",
+              "price": 300,
+              "text": {
+                "en": "What command creates a new Git repository?",
+                "ru": "Какая команда создаёт новый репозиторий Git?"
+              },
+              "answer": {
+                "en": "git init",
+                "ru": "git init"
+              }
+
+            },
+            {
+              "id": "prog-1-4",
+              "price": 400,
+              "text": {
+                "en": "What HTTP status code means 'Not Found'?",
+                "ru": "Какой HTTP-код означает «Не найдено»?"
+              },
+              "answer": {
+                "en": "404",
+                "ru": "404"
+              }
+
+            },
+            {
+              "id": "prog-1-5",
+              "price": 500,
+              "text": {
+                "en": "Who created Git?",
+                "ru": "Кто создал Git?"
+              },
+              "answer": {
+                "en": "Linus Torvalds",
+                "ru": "Линус Торвальдс"
+              }
+
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "categories": [
+        {
+          "title": {
+            "en": "Entertainment",
+            "ru": "Развлечения"
+          },
+          "questions": [
+            {
+              "id": "ent-2-1",
+              "price": 200,
+              "text": {
+                "en": "Which studio made the film Frozen?",
+                "ru": "Какая студия сняла фильм «Холодное сердце»?"
+              },
+              "answer": {
+                "en": "Disney",
+                "ru": "Disney"
+              }
+
+            },
+            {
+              "id": "ent-2-2",
+              "price": 400,
+              "text": {
+                "en": "Who directed Jurassic Park?",
+                "ru": "Кто снял «Парк Юрского периода»?"
+              },
+              "answer": {
+                "en": "Steven Spielberg",
+                "ru": "Стивен Спилберг"
+              }
+
+            },
+            {
+              "id": "ent-2-3",
+              "price": 600,
+              "text": {
+                "en": "What year was the first iPhone released?",
+                "ru": "В каком году вышел первый iPhone?"
+              },
+              "answer": {
+                "en": "2007",
+                "ru": "2007"
+              }
+
+            },
+            {
+              "id": "ent-2-4",
+              "price": 800,
+              "text": {
+                "en": "Which band sang Bohemian Rhapsody?",
+                "ru": "Какая группа исполняла «Bohemian Rhapsody»?"
+              },
+              "answer": {
+                "en": "Queen",
+                "ru": "Queen"
+              }
+
+            },
+            {
+              "id": "ent-2-5",
+              "price": 1000,
+              "text": {
+                "en": "What is the name of the wizard in Harry Potter?",
+                "ru": "Как зовут волшебника в Гарри Поттере?"
+              },
+              "answer": {
+                "en": "Harry Potter",
+                "ru": "Гарри Поттер"
+              }
+
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "World Capitals",
+            "ru": "Столицы мира"
+          },
+          "questions": [
+            {
+              "id": "cap-2-1",
+              "price": 200,
+              "text": {
+                "en": "What is the capital of Japan?",
+                "ru": "Столица Японии?"
+              },
+              "answer": {
+                "en": "Tokyo",
+                "ru": "Токио"
+              }
+
+            },
+            {
+              "id": "cap-2-2",
+              "price": 400,
+              "text": {
+                "en": "What is the capital of Australia?",
+                "ru": "Столица Австралии?"
+              },
+              "answer": {
+                "en": "Canberra",
+                "ru": "Канберра"
+              }
+
+            },
+            {
+              "id": "cap-2-3",
+              "price": 600,
+              "text": {
+                "en": "What is the capital of Egypt?",
+                "ru": "Столица Египта?"
+              },
+              "answer": {
+                "en": "Cairo",
+                "ru": "Каир"
+              }
+
+            },
+            {
+              "id": "cap-2-4",
+              "price": 800,
+              "text": {
+                "en": "What is the capital of Switzerland?",
+                "ru": "Столица Швейцарии?"
+              },
+              "answer": {
+                "en": "Bern",
+                "ru": "Берн"
+              }
+
+            },
+            {
+              "id": "cap-2-5",
+              "price": 1000,
+              "text": {
+                "en": "What is the capital of Kazakhstan?",
+                "ru": "Столица Казахстана?"
+              },
+              "answer": {
+                "en": "Astana",
+                "ru": "Астана"
+              }
+
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Literature",
+            "ru": "Литература"
+          },
+          "questions": [
+            {
+              "id": "lit-2-1",
+              "price": 200,
+              "text": {
+                "en": "Who wrote War and Peace?",
+                "ru": "Кто написал «Войну и мир»?"
+              },
+              "answer": {
+                "en": "Leo Tolstoy",
+                "ru": "Лев Толстой"
+              }
+
+            },
+            {
+              "id": "lit-2-2",
+              "price": 400,
+              "text": {
+                "en": "Who wrote Crime and Punishment?",
+                "ru": "Кто написал «Преступление и наказание»?"
+              },
+              "answer": {
+                "en": "Fyodor Dostoevsky",
+                "ru": "Фёдор Достоевский"
+              }
+
+            },
+            {
+              "id": "lit-2-3",
+              "price": 600,
+              "text": {
+                "en": "Who wrote 1984?",
+                "ru": "Кто написал «1984»?"
+              },
+              "answer": {
+                "en": "George Orwell",
+                "ru": "Джордж Оруэлл"
+              }
+
+            },
+            {
+              "id": "lit-2-4",
+              "price": 800,
+              "text": {
+                "en": "Who wrote The Master and Margarita?",
+                "ru": "Кто написал «Мастера и Маргариту»?"
+              },
+              "answer": {
+                "en": "Mikhail Bulgakov",
+                "ru": "Михаил Булгаков"
+              }
+
+            },
+            {
+              "id": "lit-2-5",
+              "price": 1000,
+              "text": {
+                "en": "Who wrote One Hundred Years of Solitude?",
+                "ru": "Кто написал «Сто лет одиночества»?"
+              },
+              "answer": {
+                "en": "Gabriel García Márquez",
+                "ru": "Габриэль Гарсиа Маркес"
+              }
+
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Nature",
+            "ru": "Природа"
+          },
+          "questions": [
+            {
+              "id": "nat-2-1",
+              "price": 200,
+              "text": {
+                "en": "What is the largest mammal on Earth?",
+                "ru": "Какое млекопитающее самое большое на Земле?"
+              },
+              "answer": {
+                "en": "Blue whale",
+                "ru": "Синий кит"
+              }
+
+            },
+            {
+              "id": "nat-2-2",
+              "price": 400,
+              "text": {
+                "en": "What gas do plants absorb from the air?",
+                "ru": "Какой газ растения поглощают из воздуха?"
+              },
+              "answer": {
+                "en": "Carbon dioxide (CO2)",
+                "ru": "Углекислый газ (CO2)"
+              }
+
+            },
+            {
+              "id": "nat-2-3",
+              "price": 600,
+              "text": {
+                "en": "What is the hardest natural substance?",
+                "ru": "Какое вещество в природе самое твёрдое?"
+              },
+              "answer": {
+                "en": "Diamond",
+                "ru": "Алмаз"
+              }
+
+            },
+            {
+              "id": "nat-2-4",
+              "price": 800,
+              "text": {
+                "en": "How many hearts does an octopus have?",
+                "ru": "Сколько сердец у осьминога?"
+              },
+              "answer": {
+                "en": "3",
+                "ru": "3"
+              }
+
+            },
+            {
+              "id": "nat-2-5",
+              "price": 1000,
+              "text": {
+                "en": "What is the smallest bone in the human body?",
+                "ru": "Какая кость в теле человека самая маленькая?"
+              },
+              "answer": {
+                "en": "Stapes (in the ear)",
+                "ru": "Стремечко (в ухе)"
+              }
+
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Food & Drink",
+            "ru": "Еда и напитки"
+          },
+          "questions": [
+            {
+              "id": "food-2-1",
+              "price": 200,
+              "text": {
+                "en": "From which country does sushi originate?",
+                "ru": "Из какой страны родом суши?"
+              },
+              "answer": {
+                "en": "Japan",
+                "ru": "Япония"
+              }
+
+            },
+            {
+              "id": "food-2-2",
+              "price": 400,
+              "text": {
+                "en": "What is the main ingredient in hummus?",
+                "ru": "Какой основной ингредиент в хумусе?"
+              },
+              "answer": {
+                "en": "Chickpeas",
+                "ru": "Нут"
+              }
+
+            },
+            {
+              "id": "food-2-3",
+              "price": 600,
+              "text": {
+                "en": "What spirit is used in a Margarita?",
+                "ru": "Какой крепкий напиток в маргарите?"
+              },
+              "answer": {
+                "en": "Tequila",
+                "ru": "Текила"
+              }
+
+            },
+            {
+              "id": "food-2-4",
+              "price": 800,
+              "text": {
+                "en": "Where did croissants originate?",
+                "ru": "Откуда родом круассаны?"
+              },
+              "answer": {
+                "en": "Austria (Vienna)",
+                "ru": "Австрия (Вена)"
+              }
+
+            },
+            {
+              "id": "food-2-5",
+              "price": 1000,
+              "text": {
+                "en": "What fruit is used to make guacamole?",
+                "ru": "Из какого фрукта делают гуакамоле?"
+              },
+              "answer": {
+                "en": "Avocado",
+                "ru": "Авокадо"
+              }
+
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Music",
+            "ru": "Музыка"
+          },
+          "questions": [
+            {
+              "id": "music-2-1",
+              "price": 200,
+              "text": {
+                "en": "How many keys are on a standard piano?",
+                "ru": "Сколько клавиш на стандартном пианино?"
+              },
+              "answer": {
+                "en": "88",
+                "ru": "88"
+              }
+
+            },
+            {
+              "id": "music-2-2",
+              "price": 400,
+              "text": {
+                "en": "What is the national instrument of Scotland?",
+                "ru": "Какой национальный инструмент Шотландии?"
+              },
+              "answer": {
+                "en": "Bagpipes",
+                "ru": "Волынка"
+              }
+
+            },
+            {
+              "id": "music-2-3",
+              "price": 600,
+              "text": {
+                "en": "Who composed the Four Seasons?",
+                "ru": "Кто написал «Времена года»?"
+              },
+              "answer": {
+                "en": "Antonio Vivaldi",
+                "ru": "Антонио Вивальди"
+              }
+
+            },
+            {
+              "id": "music-2-4",
+              "price": 800,
+              "text": {
+                "en": "In which country did the opera genre originate?",
+                "ru": "В какой стране зародился жанр оперы?"
+              },
+              "answer": {
+                "en": "Italy",
+                "ru": "Италия"
+              }
+
+            },
+            {
+              "id": "music-2-5",
+              "price": 1000,
+              "text": {
+                "en": "Who composed the Ninth Symphony?",
+                "ru": "Кто написал Девятую симфонию?"
+              },
+              "answer": {
+                "en": "Ludwig van Beethoven",
+                "ru": "Людвиг ван Бетховен"
+              }
+
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catInBagCategory": {
+    "title": {
+      "en": "Cat in the Bag",
+      "ru": "Кот в мешке"
+    },
+    "questions": [
+      {
+        "id": "cib-1",
+        "category": {
+          "en": "Mysteries of Space",
+          "ru": "Тайны космоса"
+        },
+        "price": 500,
+        "text": {
+          "en": "What is the name of the largest known structure in the universe, a wall of galaxies spanning over 1 billion light-years?",
+          "ru": "Как называется крупнейшая известная структура во вселенной — стена галактик протяжённостью более 1 миллиарда световых лет?"
+        },
+        "answer": {
+          "en": "Hercules–Corona Borealis Great Wall",
+          "ru": "Великая стена Геркулес — Северная Корона"
+        }
+      },
+      {
+        "id": "cib-2",
+        "category": {
+          "en": "Unusual Animals",
+          "ru": "Необычные животные"
+        },
+        "price": 400,
+        "text": {
+          "en": "Which mammal lays eggs and has venomous spurs on its hind legs?",
+          "ru": "Какое млекопитающее откладывает яйца и имеет ядовитые шпоры на задних лапах?"
+        },
+        "answer": {
+          "en": "Platypus",
+          "ru": "Утконос"
+        }
+      },
+      {
+        "id": "cib-3",
+        "category": {
+          "en": "Inventions",
+          "ru": "Изобретения"
+        },
+        "price": 600,
+        "text": {
+          "en": "Who invented the World Wide Web in 1989?",
+          "ru": "Кто изобрёл Всемирную паутину в 1989 году?"
+        },
+        "answer": {
+          "en": "Tim Berners-Lee",
+          "ru": "Тим Бернерс-Ли"
+        }
+      },
+      {
+        "id": "cib-4",
+        "category": {
+          "en": "Culinary Traditions",
+          "ru": "Кулинарные традиции"
+        },
+        "price": 300,
+        "text": {
+          "en": "In which country was sushi originally invented as a method of preserving fish?",
+          "ru": "В какой стране суши были изначально изобретены как способ хранения рыбы?"
+        },
+        "answer": {
+          "en": "Japan",
+          "ru": "Япония"
+        }
+      }
+    ]
+  },
+  "finalQuestion": {
+    "category": {
+      "en": "Final: World Wonders",
+      "ru": "Финал: Чудеса света"
+    },
+    "text": {
+      "en": "This ancient wonder, the only one still standing today, was built as a tomb for Pharaoh Khufu around 2560 BC. Name it.",
+      "ru": "Это древнее чудо света, единственное из семи, сохранившееся до наших дней, было построено как гробница фараона Хеопса около 2560 года до н. э. Назовите его."
+    },
+    "answer": {
+      "en": "The Great Pyramid of Giza",
+      "ru": "Великая пирамида в Гизе"
+    }
+  }
+}
